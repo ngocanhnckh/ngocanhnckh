@@ -59,7 +59,7 @@ const AGENT_REPOS = [
   ['human-write-skill', null],
 ];
 const SECURITY_REPOS = [
-  ['sharkcop-extension', 'SharkCop: a Chrome extension that uses machine learning to detect phishing URLs. Covered by PortSwigger’s The Daily Swig.'],
+  ['sharkcop-extension', 'SharkCop: a Chrome extension that uses machine learning to detect phishing URLs.'],
 ];
 const MORE_AGENTS = [
   ['1milliondollarwebsiteskill', 'agent skill that researches design trends, gets a moodboard signed off, then builds a premium website'],
