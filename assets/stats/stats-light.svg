@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ngocanhnckh&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 916, Total Commits  : 1219, Total PRs: 80, Total PRs Merged: 51, Total Issues: 8, Contributed to (last year): 47</desc>
+        <desc id="descId">Total Stars Earned: 916, Total Commits  : 1220, Total PRs: 80, Total PRs Merged: 51, Total Issues: 8, Contributed to (last year): 47</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 81.59368334704604;
+        stroke-dashoffset: 81.5812150253409;
       }
     }
   
