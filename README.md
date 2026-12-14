@@ -24,34 +24,6 @@ npx -y @yitec/renderlint http://localhost:3000
 
 [Website](https://renderlint.yitec.net) · [Get started](https://renderlint.yitec.net/get-started/) · [Rules](https://renderlint.yitec.net/rules/) · [Blog](https://renderlint.yitec.net/blog/)
 
-### Agents, skills and MCP
-
-<p align="center">
-<a href="https://github.com/ngocanhnckh/liquid-glass-frontend-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/liquid-glass-frontend-skill-dark.svg"><img src="assets/repos/liquid-glass-frontend-skill-light.svg" alt="liquid-glass-frontend-skill" width="49%"></picture></a>
-<a href="https://github.com/ngocanhnckh/mattermost-daily-report-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/mattermost-daily-report-bot-dark.svg"><img src="assets/repos/mattermost-daily-report-bot-light.svg" alt="mattermost-daily-report-bot" width="49%"></picture></a>
-<br>
-<a href="https://github.com/ngocanhnckh/claude-project-transparency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/claude-project-transparency-dark.svg"><img src="assets/repos/claude-project-transparency-light.svg" alt="claude-project-transparency" width="49%"></picture></a>
-<a href="https://github.com/ngocanhnckh/claude-code-paper-search-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/claude-code-paper-search-mcp-dark.svg"><img src="assets/repos/claude-code-paper-search-mcp-light.svg" alt="claude-code-paper-search-mcp" width="49%"></picture></a>
-<br>
-<a href="https://github.com/ngocanhnckh/editorial-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/editorial-deck-dark.svg"><img src="assets/repos/editorial-deck-light.svg" alt="editorial-deck" width="49%"></picture></a>
-<a href="https://github.com/ngocanhnckh/human-write-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/human-write-skill-dark.svg"><img src="assets/repos/human-write-skill-light.svg" alt="human-write-skill" width="49%"></picture></a>
-</p>
-
-More:
-
-- [**1milliondollarwebsiteskill**](https://github.com/ngocanhnckh/1milliondollarwebsiteskill): agent skill that researches design trends, gets a moodboard signed off, then builds a premium website
-- [**claude-skill-vanban-vn**](https://github.com/ngocanhnckh/claude-skill-vanban-vn): Claude skill for Vietnamese administrative documents (.docx) in the official Decree 30/2020 format
-- [**redstone-tester**](https://github.com/ngocanhnckh/redstone-tester): a browser that files bugs: click what looks wrong, get a Jira ticket with DOM reference, screenshots and repro steps
-- [**ai-agent-course**](https://github.com/ngocanhnckh/ai-agent-course): a 23-lesson AI agent course for working professionals (Vietnamese)
-
-### Security
-
-<p align="center">
-<a href="https://github.com/ngocanhnckh/sharkcop-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos/sharkcop-extension-dark.svg"><img src="assets/repos/sharkcop-extension-light.svg" alt="sharkcop-extension" width="49%"></picture></a>
-</p>
-
-SharkCop was featured in [PortSwigger's The Daily Swig](https://portswigger.net/daily-swig/sharkcop-google-chrome-extension-uses-machine-learning-to-detect-phishing-urls).
-
 ### Contributions
 
 I've contributed to open-source projects from these organizations:

@@ -237,7 +237,6 @@ ${lang ? `<circle cx="26" cy="${H - 22}" r="6" fill="${LANG_COLORS[lang] || T.mu
 </svg>\n`;
 }
 rmSync(join(ROOT, 'assets/repos'), { recursive: true, force: true });
-for (const [n, desc] of [...AGENT_REPOS, ...SECURITY_REPOS]) for (const t of ['dark', 'light']) out(`assets/repos/${n}-${t}.svg`, repoCard(n, desc, t));
 
 // ---------------------------------------------------------------- terminal (static asset, see assets/renderlint-terminal.svg)
 
@@ -293,24 +292,6 @@ npx -y @yitec/renderlint http://localhost:3000
 \`\`\`
 
 [Website](https://renderlint.yitec.net) · [Get started](https://renderlint.yitec.net/get-started/) · [Rules](https://renderlint.yitec.net/rules/) · [Blog](https://renderlint.yitec.net/blog/)
-
-### Agents, skills and MCP
-
-<p align="center">
-${cardRows(AGENT_REPOS)}
-</p>
-
-More:
-
-${MORE_AGENTS.map(([n, d]) => `- [**${n}**](https://github.com/${USER}/${n}): ${d}`).join('\n')}
-
-### Security
-
-<p align="center">
-${cardRows(SECURITY_REPOS)}
-</p>
-
-SharkCop was featured in [PortSwigger's The Daily Swig](https://portswigger.net/daily-swig/sharkcop-google-chrome-extension-uses-machine-learning-to-detect-phishing-urls).
 
 ### Contributions
 
