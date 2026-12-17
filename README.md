@@ -50,7 +50,7 @@ I've contributed to open-source projects from these organizations:
 <a href="https://github.com/Effect-TS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/effect-dark.svg"><img src="assets/orgs/effect-light.svg" alt="Effect" width="124" height="104"></picture></a>
 </p>
 
-20 merged pull requests so far, in projects with **more than 657k GitHub stars between them**. Each tile links to the pull request.
+20 merged pull requests so far, in projects with **more than 658k GitHub stars between them**. Each tile links to the pull request.
 
 <p align="center">
 <a href="https://github.com/react/react-native-website/pull/5349"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contrib/react-native-dark.svg"><img src="assets/contrib/react-native-light.svg" alt="React Native, 127k stars" width="150" height="150"></picture></a>
